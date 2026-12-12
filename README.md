@@ -1,6 +1,7 @@
 # VisiDB
 
-VisiDB（PostgreSQL、MySQL、MariaDB、SQLite、SQL Server、MongoDB、Redis に対応したデータベースクライアント）のリリース用リポジトリです。ソースコードはここにはありません。
+VisiDB（PostgreSQL、MySQL、MariaDB、SQLite、SQL Server、MongoDB、Redis に対応したデータベースクライアント）のリリース用リポジトリです。
+完全無料で、広告なども一切ありません。昔ながらの希少な純粋フリーソフトです。
 
 ## ダウンロード
 
@@ -13,11 +14,11 @@ VisiDB（PostgreSQL、MySQL、MariaDB、SQLite、SQL Server、MongoDB、Redis �
 | macOS（Intel）          | `VisiDB_<バージョン>_x64.dmg`                       |
 | Linux（x64）            | `VisiDB_<バージョン>_amd64.AppImage` または `.deb`  |
 
-ダウンロードしたファイルは `SHA256SUMS.txt` のチェックサムで確認できます。
 
 ## 自動アップデート
 
-インストールしたアプリは、このリポジトリの最新のリリースからアップデートします。「このアプリについて」の画面で確認とインストールができます。アップデートは署名を検証してからインストールします。
+このアプリは自動アップデートに対応しています。
+
 
 ## 起動時に警告が出た場合
 
